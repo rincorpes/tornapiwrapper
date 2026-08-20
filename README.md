@@ -19,17 +19,58 @@ A Python wrapper for the [Torn City API v2](https://www.torn.com/swagger.php), p
 * Modern, Pythonic API wrapper.
 
 
-# 💾 Instructions
-1. Install the [TornAPIWrapper](https://pypi.org/project/TornAPIWrapper) package by typing `pip install tornapiwrapper` in your terminal.
-2. Check out [examples](https://github.com/cxdzc/TornAPIWrapper/tree/main/Examples) and [documentations](https://github.com/cxdzc/TornAPIWrapper?tab=readme-ov-file#-documentations) to familiarize yourself with the API.
-3. Create an [API key](https://www.torn.com/preferences.php#tab=api).
-4. Start programming!
+## 💾 Instructions
+1. Install the [TornAPIWrapper](https://pypi.org/project/TornAPIWrapper) package with `pip install tornapiwrapper`.
+2. Create a Torn [API key](https://www.torn.com/preferences.php#tab=api).
+3. Check out the [examples](https://github.com/cxdzc/TornAPIWrapper/tree/main/Examples) and documentation to familiarize yourself with the API.
+4. Start programming.
 
-# 📑 Documentations
-There are two Torn City API documentations that I recommend reading to understand how the Torn API and TornAPIWrapper work.
+## 📑 Documentation
 
-- **[Official Torn API Docs v2:](https://www.torn.com/swagger.php)** Used by this project - best for endpoints, parameters, response schemas, and searching what to call and request.
-- **[Official Torn API Docs v1:](https://www.torn.com/api.html)** Useful reference - explains API keys, access levels, limits, error codes, and ToS details not covered in v2.
+The documentation is split into authored guides plus an auto-generated API reference.
+
+Authored guides:
+
+- getting started
+- synchronous and asynchronous client usage
+- filters and parameter handling
+- error handling
+- generated API reference
+
+Generated API reference:
+
+- `docs/source/api/`
+- generated automatically by `sphinx-apidoc`
+- refreshed by `make api`, `make html`, or `make.bat html`
+
+External Torn references:
+
+- **[Official Torn API Docs v2](https://www.torn.com/swagger.php)**: best for endpoints, parameters, response schemas, and request discovery.
+- **[Official Torn API Docs v1](https://www.torn.com/api.html)**: useful for API keys, access levels, limits, error codes, and ToS details not covered in v2.
+
+### Build Locally
+
+Install the docs dependencies:
+
+```bash
+pip install -e .[docs]
+```
+
+Build the docs on Unix-like shells:
+
+```bash
+cd docs
+make html
+```
+
+Build the docs on Windows:
+
+```powershell
+cd docs
+.\make.bat html
+```
+
+The generated HTML output is written to `docs/_build/html`.
 
 # 💝 Contributors
 <a href="https://github.com/cxdzc/TornAPIWrapper/graphs/contributors">
